@@ -1,0 +1,27 @@
+{
+  "location": "Rico, CO",
+  "title": "Fall Foliage in Rico",
+  "campsites": ["Rico Dispersed"],
+  "date_start": "2026-10-04",
+  "date_end": "2026-10-06",
+  "summary": "We set off for Rico to do some leaf peeping. The highway was littered with pockets of yellow, golden, and orange aspens. We had planned to return to one of the campsites we stayed at earlier this summer only to discover that the campgrounds were all closed for the year. Instead, we found a nice pull out off the road, in our own little aspen patch. Colin was feeling a little under the weather, so we spent a couple of days relaxing, reading and going on short walks. And I got to binge some Gilmore Girls to really set the fall mood. Before continuing onward to Moab, we stopped in Telluride for a short hike up to Bridal Veil Falls. It was a gorgeous day, with peak fall colors, so the trail was busy but very beautiful nonetheless. <br><br><b>-Helen</b>",
+  "flight": false,
+  "photos": [
+    {
+      "caption": "Our camping spot in the aspens.",
+      "pth": "rico_camp.webp"
+    },
+    {
+      "caption": "Helen enjoying her book in the hammock.",
+      "pth": "kindle_hammock.webp"
+    },
+    {
+      "caption": "Fall colors.",
+      "pth": "colors.webp"
+    },
+    {
+      "caption": "Bridal Veil Falls.",
+      "pth": "bridal.webp"
+    }
+  ]
+}
