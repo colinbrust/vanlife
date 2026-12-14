@@ -1,0 +1,43 @@
+{
+  "location": "Goblin Valley, UT",
+  "title": "Hanging in the Hoodoos",
+  "campsites": ["Wild Horse Road Dispersed Camping"],
+  "date_start": "2026-10-26",
+  "date_end": "2026-10-28",
+  "summary": "After spending another couple of weeks in Durango chasing fall colors and hanging with friends and family, we hit the road for another week of fun in Utah. We met up with our friend Tiffany outside of Goblin Valley State Park. We could see evidence of the recent rains in the muddy dirt roads that made dispersed camping a little tricky but we managed to find a road we could pull onto and a nice little campsite set against some neat sandy formations. We didn't have any firewood but luckily found a pile of damp wood left by another camper that we stoked into burning with lots of tumbleweed. We spent a day in the area exploring the goblins and some of the nearby slot canyons. Most still had standing water which we discovered was much too cold to be wading through.<br><br><b>-Helen</b>",
+  "flight": false,
+  "photos": [
+    {
+      "caption": "Our camp in Goblin Valley",
+      "pth": "goblin_camp.webp"
+    },
+    {
+      "caption": "Tumbleweed fire starter",
+      "pth": "goblin_fire.webp"
+    },
+    {
+      "caption": "The beautiful full moon!",
+      "pth": "goblin_moon.webp"
+    },
+    {
+      "caption": "Another view of camp",
+      "pth": "goblin_camp2.webp"
+    },
+    {
+      "caption": "The Goblin's Lair cave",
+      "pth": "goblin_cave.webp"
+    },
+    {
+      "caption": "Helen sitting on the throne",
+      "pth": "throne.webp"
+    },
+    {
+      "caption": "The hoodoos in the park",
+      "pth": "goblins.webp"
+    },
+    {
+      "caption": "Meandering through a slot canyon",
+      "pth": "slot.webp"
+    }
+  ]
+}

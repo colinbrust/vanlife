@@ -1,0 +1,59 @@
+{
+  "location": "Moab, UT",
+  "title": "Halloween Camping Meetup",
+  "campsites": ["Grandstaff Campground", "Ken's Lake Campground"],
+  "date_start": "2026-10-28",
+  "date_end": "2026-11-01",
+  "summary": "The following day we headed back towards Moab for a night because we'd be meeting a bunch of friends from Missoula for halloween weekend! Tiffany had a protein bar brand photo shoot to do so we were enlisted as models in a biking photo shoot. We spent the evening up on the slickrock biking and posing and watching the sunset. <br><br>We were unsure if the sandstone would be dry enough for us to climb the next day but luckily it was and we got to spend two days climbing at Wall Street in Moab with the whole crew. The weekend was a little rainy and cold but we managed to get in some hikes, bike rides, climbing and halloween shenanigans around the fire. <br><br> It ended up that this was our last camping adventure of our official vanlife year since we decided to head up to Missoula to get our house ready and ultimately leave the van behind for the rest of the year. It is definitely bittersweet having it come to an end. Part of me is ready to be back in our home, with our routine and our community, and part of me will certainly yearn to be sitting on a California beach with nothing to do but anything we want. We are keeping the van, so the adventures are not through, but we certainly had a pretty special year together, the three of us living life with the comforts, limitations and freedoms of living in a van. I'm so glad we made it happen, thanks for tagging along.<br><br><b>-Helen</b>",
+  "flight": false,
+  "photos": [
+    {
+      "caption": "A picture of us during our photo shoot",
+      "pth": "slickrock_pic.webp"
+    },
+    {
+      "caption": "The sunset on the slickrock",
+      "pth": "slickrock_sunset.webp"
+    },
+    {
+      "caption": "Maya hogging the chair",
+      "pth": "dog_chair.webp"
+    },
+    {
+      "caption": "The roadside climbing at Wall Street",
+      "pth": "climbing.webp"
+    },
+    {
+      "caption": "Colin climbing at Wall Street",
+      "pth": "wall_st_climbing.webp"
+    },
+    {
+      "caption": "Hiking from Ken's Lake Campground",
+      "pth": "camp_hike.webp"
+    },
+    {
+      "caption": "The falls above our campsite",
+      "pth": "falls.webp"
+    },
+    {
+      "caption": "Group ride on slickrock trails",
+      "pth": "slickrock_ride.webp"
+    },
+    {
+      "caption": "Group selfie",
+      "pth": "mtb_ride.webp"
+    },
+    {
+      "caption": "Colin rocking the shades",
+      "pth": "cool_shades.webp"
+    },
+    {
+      "caption": "Helen's impromptu birthday cake",
+      "pth": "bday_cake.webp"
+    },
+    {
+      "caption": "The halloween outfits",
+      "pth": "halloween.webp"
+    }
+  ]
+}

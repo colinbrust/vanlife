@@ -568,5 +568,23 @@
     "date_start": "2026-10-07",
     "lat": 38.5738096,
     "lng": -109.5462140
+  },
+  {
+    "location": "Goblin Valley, UT",
+    "date_start": "2026-10-26",
+    "lat": 38.5981639,
+    "lng": -110.6999678
+  },
+  {
+    "location": "Moab, UT",
+    "date_start": "2026-10-28",
+    "lat": 38.5738096,
+    "lng": -109.5462140
+  },
+  {
+    "location": "Missoula, MT",
+    "date_start": "2026-11-02",
+    "lat": 46.8701049,
+    "lng": -113.9952670
   }
 ]

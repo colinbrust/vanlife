@@ -246,6 +246,7 @@ sf_obj <- sf::st_sf(props_df, geometry = sf::st_sfc(geometry_list, crs = 4326))
 
 # Write GeoJSON
 cat("Writing GeoJSON to", OUTPUT_FILE, "\n")
+if (file.exists(OUTPUT_FILE)) file.remove(OUTPUT_FILE)
 sf::write_sf(sf_obj, OUTPUT_FILE)
 
 cat("\n✓ Complete!\n")
