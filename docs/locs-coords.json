@@ -586,5 +586,17 @@
     "date_start": "2026-11-02",
     "lat": 46.8701049,
     "lng": -113.9952670
+  },
+  {
+    "location": "Antigua, Guatemala",
+    "date_start": "2026-02-18",
+    "lat": 14.5567814,
+    "lng": -90.7337346
+  },
+  {
+    "location": "Chicago, IL",
+    "date_start": "2026-07-01",
+    "lat": 41.8755616,
+    "lng": -87.6244212
   }
 ]

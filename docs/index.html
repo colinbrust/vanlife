@@ -896,20 +896,32 @@
         function buildFlightArcPoints(fromLoc, toLoc) {
             const from = L.latLng(fromLoc.lat, fromLoc.lng);
             const to = L.latLng(toLoc.lat, toLoc.lng);
-            const flightDistance = Math.hypot(to.lat - from.lat, to.lng - from.lng) || 1;
-            const arcScale = Math.min(3.5, Math.max(0.75, flightDistance * 0.6));
-            const perpendicularLat = -((to.lng - from.lng) / flightDistance) * arcScale;
-            const perpendicularLng = ((to.lat - from.lat) / flightDistance) * arcScale;
-            const midpoint = L.latLng(
-                (from.lat + to.lat) / 2,
-                (from.lng + to.lng) / 2
-            );
-            const arcMidpoint = L.latLng(
-                midpoint.lat + perpendicularLat,
-                midpoint.lng + perpendicularLng
+            const dLat = to.lat - from.lat;
+            const dLng = to.lng - from.lng;
+            const flightDistance = Math.hypot(dLat, dLng) || 1;
+
+            // Control point sits off the midpoint, perpendicular to the path,
+            // to the left of the direction of travel (north for eastbound flights).
+            const bulge = flightDistance * 0.3;
+            const control = L.latLng(
+                (from.lat + to.lat) / 2 + (dLng / flightDistance) * bulge,
+                (from.lng + to.lng) / 2 - (dLat / flightDistance) * bulge
             );
 
-            return [from, arcMidpoint, to];
+            // Sample a quadratic Bezier curve for a smooth arc.
+            const segments = 64;
+            const points = [];
+            for (let i = 0; i <= segments; i += 1) {
+                const t = i / segments;
+                const a = (1 - t) * (1 - t);
+                const b = 2 * (1 - t) * t;
+                const c = t * t;
+                points.push(L.latLng(
+                    a * from.lat + b * control.lat + c * to.lat,
+                    a * from.lng + b * control.lng + c * to.lng
+                ));
+            }
+            return points;
         }
 
         function getPreviousNonFlightIndex(index) {
